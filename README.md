@@ -1,0 +1,1 @@
+# uchinchi-django-loyiham
